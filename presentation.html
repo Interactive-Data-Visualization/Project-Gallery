@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>02.532 Project Video Gallery</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #0b0f14;
+  color: #e7eef7;
+}
+
+header {
+  padding: 18px;
+  border-bottom: 1px solid rgba(231,238,247,0.1);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.grid {
+  padding: 18px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid rgba(231,238,247,0.12);
+  background: rgba(255,255,255,0.03);
+  border-radius: 14px;
+  padding: 14px 10px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  transition: transform 120ms ease, border-color 120ms ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(231,238,247,0.25);
+}
+
+.icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-size: 34px;
+  background: rgba(231,238,247,0.08);
+}
+
+.card.youtube .icon::before { content: "▶"; }
+.card.bilibili .icon::before { content: "📺"; }
+.card.gdrive .icon::before { content: "☁"; }
+.card.video .icon::before { content: "🎬"; }
+
+.sid {
+  font-size: 13px;
+  opacity: 0.9;
+}
+</style>
+</head>
+
+<body>
+<header>
+  <h1>02.532 Project Video Gallery</h1>
+</header>
+
+<main class="grid">
+
+            <a class="card youtube"
+               href="https://youtu.be/hNYwXVpSg54"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1003724</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/kuM2JAlQAFE"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1008365</div>
+            </a>
+            
+
+            <a class="card video"
+               href="https://us06web.zoom.us/clips/share/3IYxcB7TRWa9c6olDSt9wQ"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1009619</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/Oc5gUQaRQFQ"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1009893</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/yGDEg9N9dyg"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010681</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/zyW7eZsjTfM"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010740</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/93HZvnC75Eg"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010748</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/tPyTsNHpWiA"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010756</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://www.youtube.com/watch?v=KuymvwnhDj8"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010759</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/0o6laLo_x_Y"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010763</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/B334JW5a95Y"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010764</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/04T0jhgIBiE"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010767</div>
+            </a>
+            
+
+            <a class="card gdrive"
+               href="https://drive.google.com/file/d/1idPVy18PxDusj7LfmeV-J86KbSldgZTA/view?usp=sharing"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010768</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://www.youtube.com/watch?v=-VwyWIRPX8Q"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010768</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/MmcSNTeejxU"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010773</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/VhaO8TVJyro?si=HtNXdNdr0zU86Ue7"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010776</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/FQJrbUaxqu8"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010783</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/9V_NAwlKeaE"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010791</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/2XX7q13KzYI"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010796</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/R0BepQ6Wf0U"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010797</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/sa7p2Tzc2B4"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010808</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/_R1aDBsZ8EE"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010813</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/1dQW_P125A8"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010817</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://www.youtube.com/watch?v=R8Wq6J-VDPI"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010826</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/6ZCs1oNXcq8"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010839</div>
+            </a>
+            
+
+            <a class="card gdrive"
+               href="https://drive.google.com/file/d/1OP8yX4j9f2MDzjbfVZgbjromIKybeSeO/view?usp=share_link"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010846</div>
+            </a>
+            
+
+            <a class="card gdrive"
+               href="https://drive.google.com/file/d/1_eNO1680t58KChnpJqZF2gCS1zlXYdas/view?usp=sharing"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010850</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://www.youtube.com/watch?v=fjZSCwp7lZs"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010969</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/nm-Hnn51QvE"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010970</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/qD4tepIGYL0"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010979</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/JuDDW0gto2c"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010984</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/iCOcCtDUh9o"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010991</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/1Rvpbi8zzVw"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1010996</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/VPPWsYwAzIs"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1011001</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/aQ-pEKuVfw8"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1011027</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/dG4icw2hspw"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1011063</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/nP9o6Xi342M"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1011073</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/oofwbZMmfqA"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1011113</div>
+            </a>
+            
+
+            <a class="card gdrive"
+               href="https://drive.google.com/file/d/19K1STBeNyUYpbmpu5qSRz5PfbBqwf_YJ/view?usp=sharing"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1011114</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://www.youtube.com/watch?v=9vLslG-sDsY"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1011115</div>
+            </a>
+            
+
+            <a class="card youtube"
+               href="https://youtu.be/veKM3_lFHfA"
+               target="_blank"
+               rel="noopener noreferrer">
+              <div class="icon"></div>
+              <div class="sid">1011116</div>
+            </a>
+            
+</main>
+
+</body>
+</html>
